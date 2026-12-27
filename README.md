@@ -47,3 +47,9 @@ I enjoy things outside the world of data and technology too!
 🧠 Learning — Curious about behavioural economics, emerging technology and how people make decisions.
 
 🤝 Let's Connect
+
+### 📊 GitHub Overview
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kartike1919&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kartike1919&layout=compact&theme=tokyonight)
