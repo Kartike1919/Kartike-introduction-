@@ -16,7 +16,7 @@ Business Intelligence: Power BI, Tableau, Data Visualization
 
 Databases: PostgreSQL, MySQL
 
-Cloud & Tools: AWS (Fundamentals), Git, GitHub
+Cloud & Tools: AWS (Fundamentals), Git 
 
 Analytics: Product Analytics, KPI Tracking, Funnel Analysis, A/B Testing, CRO
 
@@ -32,12 +32,10 @@ Other: Data Cleaning, Data Modeling, Dashboard Development
 
 💼 Experience
 
+AJ Media — Junior Data Analyst
 Atlys — Data & Operations Intern
 
-AJ Media — Junior Data Analyst
-
 ⚽ Beyond Technology
-
 I enjoy things outside the world of data and technology too!
 
 ⚽ Football — Former university football team captain; passionate about competitive football.
@@ -47,9 +45,5 @@ I enjoy things outside the world of data and technology too!
 ✈️ Travel & Exploration — Love discovering new places, cultures and experiences.
 
 🧠 Learning — Curious about behavioural economics, emerging technology and how people make decisions.
-
-🌱 Currently Exploring
-
-Product Analytics, AI-powered products, business intelligence, cloud technologies and data-driven decision-making.
 
 🤝 Let's Connect
