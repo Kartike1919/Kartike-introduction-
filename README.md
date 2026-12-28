@@ -33,6 +33,7 @@ Other: Data Cleaning, Data Modeling, Dashboard Development
 💼 Experience
 
 AJ Media — Junior Data Analyst
+
 Atlys — Data & Operations Intern
 
  Beyond Technology
