@@ -35,7 +35,7 @@ Other: Data Cleaning, Data Modeling, Dashboard Development
 AJ Media — Junior Data Analyst
 Atlys — Data & Operations Intern
 
-⚽ Beyond Technology
+ Beyond Technology
 I enjoy things outside the world of data and technology too!
 
 ⚽ Football — Former university football team captain; passionate about competitive football.
